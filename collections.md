@@ -59,7 +59,8 @@
 
 <p>---</p>
 
-<p>[6] Rendered by me from Paul Graham's essay, <a href="https://paulgraham.com/conformism.html" target="_blank"><i>The Four Quadrants of Conformism</a></p>
+<p>[6] Rendered by me from Paul Graham's essay, <a href="https://paulgraham.com/conformism.html" target="_blank"><i>The Four Quadrants of Conformism</i> </a> </p>
+  
 <table>
   <tr><td>AGGRESIVLY CONVENTIONALLY-MINDED INDIVIDUALS</td><td>AGGRESIVLY INDEPENDENT-MINDED INDIVIDUALS</td></tr>
   <tr><td>1. Believe the rules must be obeyed and people who disobey these rules should be punished.  2. Dislike outgroups. These are often the "tattletales".</td><td>1. When see a rule, the first impulse is to break it.  2. Often the "naughty" rule breaker types governed by "Eppur si muove"</td></tr>
