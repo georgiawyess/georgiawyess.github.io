@@ -41,29 +41,39 @@ h2 {
   font-weight: normal;
 }
 
+
 .intro {
-  display: flex;
+  display: flex !important;
+  flex-direction: row !important;
   align-items: flex-start;
   gap: 24px;
   margin: 25px 0 35px;
+  width: 100%;
 }
 
-.profile-photo {
-  width: 180px;
-  height: auto;
+.intro img.profile-photo {
+  display: block !important;
+  width: 180px !important;
+  min-width: 180px;
+  max-width: 180px !important;
+  height: auto !important;
   object-fit: cover;
+  flex-shrink: 0;
 }
 
-.intro h2 {
-  margin-top: 0;
+.intro > div {
+  flex: 1;
+  min-width: 0;
 }
 
 @media (max-width: 520px) {
   .intro {
-    flex-direction: column;
+    flex-direction: column !important;
   }
 
-  .profile-photo {
-    width: 150px;
+  .intro img.profile-photo {
+    width: 150px !important;
+    min-width: 150px;
+    max-width: 150px !important;
   }
 }
