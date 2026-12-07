@@ -8,12 +8,12 @@
 
 <hr>
 
-<div class="intro" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 30px; margin-top: 30px;">
+<div class="intro" style="display: flex; align-items: flex-start; gap: 30px; margin-top: 30px;">
 
 <img
-  src="./headshot.jpg"
+  src="photos/headshot.jpg"
   alt="Photo of Georgia Wyess"
-  style="width: 60%; max-width: 500px; height: auto; filter: brightness(1.2);">
+  style="width: 30%; max-width: 200px; height: auto; filter: brightness(1);">
 
   <div style="flex: 1; min-width: 250px;">
     <p>Georgia Wyess currently teaches mathematics and has a background in political science research and data analysis. She graduated from the University of California, Los Angeles (UCLA), with a B.A. in political science and departmental honors for her undergraduate thesis, which examined the relationship between district competition and ideological positioning in the U.S. House of Representatives.</p>
