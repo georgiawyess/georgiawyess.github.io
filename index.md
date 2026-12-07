@@ -11,7 +11,7 @@
 <div class="intro" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 30px; margin-top: 30px;">
 
 <img
-  src="./R1-06381-0034.JPG"
+  src="./headshot.jpg"
   alt="Photo of Georgia Wyess"
   style="width: 60%; max-width: 500px; height: auto; filter: brightness(1.2);">
 
